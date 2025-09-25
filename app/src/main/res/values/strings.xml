@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">LittlRun</string>
+    <string name="title_activity_tracing">TracingActivity</string>
+    <string name="title_activity_settings">SettingsActivity</string>
+</resources>

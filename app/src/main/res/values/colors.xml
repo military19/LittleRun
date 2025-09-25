@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary colors -->
+    <color name="primary_blue">#2196F3</color>
+    <color name="secondary_green">#4CAF50</color>
+    <color name="tertiary_orange">#FF9800</color>
+    
+    <!-- Background colors -->
+    <color name="background_white">#FFFFFF</color>
+    <color name="background_dark">#121212</color>
+    <color name="surface_light">#F5F5F5</color>
+    <color name="surface_dark">#1E1E1E</color>
+    
+    <!-- Tracing colors -->
+    <color name="tracing_path">#FF9800</color>
+    <color name="user_path">#2196F3</color>
+    <color name="success">#4CAF50</color>
+    <color name="error">#F44336</color>
+    
+    <!-- Text colors -->
+    <color name="text_primary">#000000</color>
+    <color name="text_secondary">#424242</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_on_dark">#FFFFFF</color>
+    
+    <!-- High contrast colors for accessibility -->
+    <color name="high_contrast_blue">#1976D2</color>
+    <color name="high_contrast_green">#388E3C</color>
+    <color name="high_contrast_red">#D32F2F</color>
+    <color name="high_contrast_orange">#F57C00</color>
+</resources>

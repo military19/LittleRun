@@ -1,0 +1,207 @@
+{
+  "levels": [
+    {
+      "id": 1,
+      "name": "Uppercase Letters",
+      "description": "Learn to trace uppercase letters A-Z",
+      "content": [
+        {
+          "id": "letter_A",
+          "character": "A",
+          "audioFile": "letter_a.mp3",
+          "tracingData": "M50,150 L100,50 L150,150 M75,100 L125,100",
+          "difficulty": 1,
+          "category": "LETTERS_UPPERCASE"
+        },
+        {
+          "id": "letter_B",
+          "character": "B",
+          "audioFile": "letter_b.mp3",
+          "tracingData": "M50,50 L50,150 L120,150 L140,130 L140,100 L120,80 L50,80 L120,80 L140,60 L140,30 L120,50",
+          "difficulty": 1,
+          "category": "LETTERS_UPPERCASE"
+        },
+        {
+          "id": "letter_C",
+          "character": "C",
+          "audioFile": "letter_c.mp3",
+          "tracingData": "M150,50 L100,50 L50,100 L50,100 L100,150 L150,150",
+          "difficulty": 1,
+          "category": "LETTERS_UPPERCASE"
+        },
+        {
+          "id": "letter_D",
+          "character": "D",
+          "audioFile": "letter_d.mp3",
+          "tracingData": "M50,50 L50,150 L120,150 L150,120 L150,80 L120,50",
+          "difficulty": 1,
+          "category": "LETTERS_UPPERCASE"
+        },
+        {
+          "id": "letter_E",
+          "character": "E",
+          "audioFile": "letter_e.mp3",
+          "tracingData": "M50,50 L50,150 L150,150 M50,50 L150,50 M50,100 L120,100",
+          "difficulty": 1,
+          "category": "LETTERS_UPPERCASE"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Lowercase Letters",
+      "description": "Learn to trace lowercase letters a-z",
+      "content": [
+        {
+          "id": "letter_a",
+          "character": "a",
+          "audioFile": "letter_a_lower.mp3",
+          "tracingData": "M100,100 C100,80 120,80 120,100 C120,120 100,120 100,100 M100,100 L100,150",
+          "difficulty": 2,
+          "category": "LETTERS_LOWERCASE"
+        },
+        {
+          "id": "letter_b",
+          "character": "b",
+          "audioFile": "letter_b_lower.mp3",
+          "tracingData": "M50,50 L50,150 M50,100 C50,80 70,80 90,100 C90,120 70,120 50,100",
+          "difficulty": 2,
+          "category": "LETTERS_LOWERCASE"
+        },
+        {
+          "id": "letter_c",
+          "character": "c",
+          "audioFile": "letter_c_lower.mp3",
+          "tracingData": "M120,100 C120,80 100,80 80,100 C80,120 100,120 120,100",
+          "difficulty": 2,
+          "category": "LETTERS_LOWERCASE"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Numbers",
+      "description": "Learn to trace numbers 0-9",
+      "content": [
+        {
+          "id": "number_0",
+          "character": "0",
+          "audioFile": "number_0.mp3",
+          "tracingData": "M100,50 C150,50 150,100 150,150 C150,200 100,200 50,150 C50,100 50,50 100,50",
+          "difficulty": 1,
+          "category": "NUMBERS"
+        },
+        {
+          "id": "number_1",
+          "character": "1",
+          "audioFile": "number_1.mp3",
+          "tracingData": "M100,50 L100,150 M80,70 L100,50 L120,70",
+          "difficulty": 1,
+          "category": "NUMBERS"
+        },
+        {
+          "id": "number_2",
+          "character": "2",
+          "audioFile": "number_2.mp3",
+          "tracingData": "M50,50 L150,50 L150,100 L50,100 L50,150 L150,150",
+          "difficulty": 1,
+          "category": "NUMBERS"
+        },
+        {
+          "id": "number_3",
+          "character": "3",
+          "audioFile": "number_3.mp3",
+          "tracingData": "M50,50 L150,50 L150,100 L100,100 L150,100 L150,150 L50,150",
+          "difficulty": 1,
+          "category": "NUMBERS"
+        },
+        {
+          "id": "number_4",
+          "character": "4",
+          "audioFile": "number_4.mp3",
+          "tracingData": "M50,50 L50,100 L150,100 L150,50 L150,150",
+          "difficulty": 1,
+          "category": "NUMBERS"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Simple Words",
+      "description": "Learn to trace common words",
+      "content": [
+        {
+          "id": "word_cat",
+          "character": "cat",
+          "audioFile": "word_cat.mp3",
+          "tracingData": "W",
+          "difficulty": 1,
+          "category": "WORDS"
+        },
+        {
+          "id": "word_dog",
+          "character": "dog",
+          "audioFile": "word_dog.mp3",
+          "tracingData": "W",
+          "difficulty": 1,
+          "category": "WORDS"
+        },
+        {
+          "id": "word_sun",
+          "character": "sun",
+          "audioFile": "word_sun.mp3",
+          "tracingData": "W",
+          "difficulty": 1,
+          "category": "WORDS"
+        },
+        {
+          "id": "word_moon",
+          "character": "moon",
+          "audioFile": "word_moon.mp3",
+          "tracingData": "W",
+          "difficulty": 2,
+          "category": "WORDS"
+        },
+        {
+          "id": "word_star",
+          "character": "star",
+          "audioFile": "word_star.mp3",
+          "tracingData": "W",
+          "difficulty": 2,
+          "category": "WORDS"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Advanced Words",
+      "description": "Learn to trace longer words",
+      "content": [
+        {
+          "id": "word_elephant",
+          "character": "elephant",
+          "audioFile": "word_elephant.mp3",
+          "tracingData": "W",
+          "difficulty": 4,
+          "category": "WORDS"
+        },
+        {
+          "id": "word_butterfly",
+          "character": "butterfly",
+          "audioFile": "word_butterfly.mp3",
+          "tracingData": "W",
+          "difficulty": 4,
+          "category": "WORDS"
+        },
+        {
+          "id": "word_rainbow",
+          "character": "rainbow",
+          "audioFile": "word_rainbow.mp3",
+          "tracingData": "W",
+          "difficulty": 3,
+          "category": "WORDS"
+        }
+      ]
+    }
+  ]
+}
